@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Student Academic Record System</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="container">
+<h1>Student Academic Record System</h1><p>Manage student marks, attendance and grades</p>
+<form id="recordForm">
+<input id="roll_no" placeholder="Roll No" required><input id="name" placeholder="Student Name" required>
+<input id="course" placeholder="Course" required><input id="year" placeholder="Year" required>
+<input id="semester" placeholder="Semester" required><input id="subject" placeholder="Subject" required>
+<input id="marks" type="number" min="0" max="100" placeholder="Marks" required>
+<input id="attendance" type="number" min="0" max="100" placeholder="Attendance %" required>
+<button type="submit">Add Record</button><button type="button" id="cancelBtn" hidden>Cancel</button>
+</form>
+<input id="search" class="search" placeholder="Search by name, roll no or subject">
+<div class="table"><table><thead><tr>
+<th>ID</th><th>Roll No</th><th>Name</th><th>Course</th><th>Year</th><th>Sem</th><th>Subject</th><th>Marks</th><th>Attendance</th><th>Grade</th><th>Action</th>
+</tr></thead><tbody id="recordsBody"></tbody></table></div>
+</div><script src="script.js"></script></body></html>
